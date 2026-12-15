@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>斗拱 · 木的关节｜檐下中国</title>
+  <meta name="description" content="斗拱由栌斗、华拱、泥道拱、散斗、下昂、令拱组成；榫卯不用一颗钉子，把木头接成整体。附斗拱分解图与榫卯试装演示。">
+  <meta name="author" content="【徐杰】">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="檐下中国 · 返回首页">
+        <span class="brand__seal" aria-hidden="true">檐</span>
+        <span class="brand__text">
+          <strong>檐下中国</strong>
+          <small>UNDER THE EAVES</small>
+        </span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+        <span class="sr-only">展开导航</span>
+      </button>
+      <nav class="nav__menu" id="site-menu" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="roofs.html">屋顶</a>
+        <a href="dougong.html" class="is-active" aria-current="page">斗拱</a>
+        <a href="garden.html">园林</a>
+        <a href="about.html">关于</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero__img" src="images/banner-dougong.jpg" alt="中国古建筑木构斗拱特写插画，层层出跳的拱与昂承托梁枋">
+      <div class="page-hero__body">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span><span>斗拱</span>
+        </nav>
+        <h1 class="page-hero__title">斗拱</h1>
+        <div class="page-hero__meta">
+          <em>CHAPTER TWO</em>
+          <p>木的关节 · 一块木头咬住另一块</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="intro reveal">
+          <p class="lead dropcap">斗拱是中国木构里最费工、也最诚实的一处。它不藏力，也不假装有力：层层出跳的拱，把屋面的重量一级一级往外、往下传到柱子上；地震来时，这些可以微微错动的节点，又像一组弹簧，把力卸掉。</p>
+          <p>一朵斗拱，少则二三十个构件，多则上百。它们彼此咬合，不用一颗钉子。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 斗拱分解图 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">构</span>
+          <p class="eyebrow">ANATOMY</p>
+          <h2>一座斗拱的零件</h2>
+          <p class="chapter-head__desc">下图为构件分解示意，自下而上为叠合次序。点选右侧名称，图中对应的构件会亮起。</p>
+        </header>
+
+        <div class="dg-layout reveal">
+          <figure class="dg-figure">
+            <svg viewBox="0 224 640 292" role="img" aria-label="斗拱构件分解示意图：自下而上为柱、栌斗、泥道拱、散斗、华拱、下昂、令拱">
+              <!-- 中轴虚线：提示叠合次序 -->
+              <path class="r-leader" d="M320 232V492" stroke-dasharray="4 7" opacity="0.55"/>
+
+              <!-- 柱（静态参照） -->
+              <g class="dg-static">
+                <rect class="dg-shape" x="292" y="420" width="56" height="68"/>
+                <rect class="dg-shape" x="306" y="406" width="28" height="14"/>
+              </g>
+              
+
+              <!-- 1 栌斗 -->
+              <g class="dg-part" data-part="ludou" tabindex="0" role="img" aria-label="栌斗">
+                <path class="dg-shape dg-dou" d="M288 374H352L340 406H300Z"/>
+                <text class="dg-num" x="320" y="396">1</text>
+              </g>
+
+              <!-- 2 泥道拱 -->
+              <g class="dg-part" data-part="nidao" tabindex="0" role="img" aria-label="泥道拱">
+                <rect class="dg-shape dg-gong" x="252" y="352" width="136" height="22"/>
+                <text class="dg-num" x="320" y="369">2</text>
+              </g>
+
+              <!-- 4 散斗（两只） -->
+              <g class="dg-part" data-part="sandou" tabindex="0" role="img" aria-label="散斗">
+                <path class="dg-shape dg-dou" d="M240 330H274L278 352H236Z"/>
+                <path class="dg-shape dg-dou" d="M366 330H400L404 352H362Z"/>
+                <text class="dg-num" x="257" y="346">4</text>
+              </g>
+
+              <!-- 3 华拱 -->
+              <g class="dg-part" data-part="huagong" tabindex="0" role="img" aria-label="华拱">
+                <rect class="dg-shape dg-gong" x="210" y="308" width="220" height="22"/>
+                <text class="dg-num" x="320" y="325">3</text>
+              </g>
+
+              <!-- 5 下昂 -->
+              <g class="dg-part" data-part="xiaang" tabindex="0" role="img" aria-label="下昂">
+                <path class="dg-shape dg-ang" d="M254 286L424 270L428 286L258 302Z"/>
+                <text class="dg-num" x="338" y="290">5</text>
+              </g>
+
+              <!-- 6 令拱 -->
+              <g class="dg-part" data-part="linggong" tabindex="0" role="img" aria-label="令拱">
+                <rect class="dg-shape dg-gong" x="170" y="240" width="300" height="22"/>
+                <text class="dg-num" x="320" y="257">6</text>
+              </g>
+            </svg>
+            <figcaption>斗拱构件分解 · 数字对应右侧构件</figcaption>
+          </figure>
+
+          <div class="dg-panel">
+            <ul class="dg-parts" id="dgParts">
+              <li>
+                <button type="button" data-part="ludou" aria-pressed="false">
+                  <span class="num">1</span>
+                  <span class="name">栌斗</span>
+                  <span class="desc">坐在柱头上的大斗，整朵斗拱的底座。四面开口，承托纵横两个方向的拱。</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-part="nidao" aria-pressed="false">
+                  <span class="num">2</span>
+                  <span class="name">泥道拱</span>
+                  <span class="desc">与墙面平行的拱，垂直于纸面，和华拱在栌斗上十字相交，稳住进深方向的受力。</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-part="huagong" aria-pressed="false">
+                  <span class="num">3</span>
+                  <span class="name">华拱</span>
+                  <span class="desc">垂直于墙面、向外出跳的拱，是“出跳”的主角；每出一跳，屋檐就向外多伸一段。</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-part="sandou" aria-pressed="false">
+                  <span class="num">4</span>
+                  <span class="name">散斗</span>
+                  <span class="desc">拱端与拱上的小斗，承托上一层构件，把一个点的荷载分散成一个面。</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-part="xiaang" aria-pressed="false">
+                  <span class="num">5</span>
+                  <span class="name">下昂</span>
+                  <span class="desc">斜向下伸出的构件，像杠杆一样压住檐口，让深远的出檐不至于倾覆。宋式多用真昂，清式渐变为假昂。</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-part="linggong" aria-pressed="false">
+                  <span class="num">6</span>
+                  <span class="name">令拱</span>
+                  <span class="desc">最外一跳上的横拱，承托撩檐枋与檐口，直接顶住屋顶探出来的那一部分。</span>
+                </button>
+              </li>
+            </ul>
+            <p class="dg-hint">提示：悬停图中数字，或点击上方名称查看说明。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 榫卯 ===== -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">卯</span>
+          <p class="eyebrow">MORTISE &amp; TENON</p>
+          <h2>不用钉子的四种接法</h2>
+          <p class="chapter-head__desc">榫为凸，卯为凹。木头的形状互相限制，越受力，咬得越紧。</p>
+        </header>
+
+        <div class="intro reveal">
+          <p>榫卯出现得比中国建筑更早。浙江余姚河姆渡遗址出土的木构件上，已经有燕尾榫与带销钉的圆榫，距今约七千年。到了宋代，《营造法式》把各类榫卯的尺寸与用法写进了规范。</p>
+          <p>它的原理并不神秘：把两块木头做成互相嵌入的形状，受力时不是靠钉子或胶去“拉”，而是靠木料本身的挤压与摩擦去“卡”。所以老房子可以拆开、搬走、再装回去。</p>
+        </div>
+
+        <div class="joinery reveal">
+          <div class="joinery__item">
+            <h3>燕尾榫 <em>Dovetail</em></h3>
+            <p>一头宽一头窄，像燕子的尾巴。越往外拉越紧，多用在梁枋端头，抗拉。</p>
+          </div>
+          <div class="joinery__item">
+            <h3>馒头榫 <em>Round Tenon</em></h3>
+            <p>柱头做成馒头状的凸榫，插入梁底的卯眼，定位、抗剪，安装时可微调方向。</p>
+          </div>
+          <div class="joinery__item">
+            <h3>箍头榫 <em>Corner Joint</em></h3>
+            <p>转角处两根构件互相箍住，柱头不出头。做法复杂，但转角处最稳。</p>
+          </div>
+          <div class="joinery__item">
+            <h3>走马销 <em>Sliding Pin</em></h3>
+            <p>可以拆装的暗销，推入即锁，退出即开。常用于屏风、隔扇与可搬动的家具。</p>
+          </div>
+        </div>
+
+        <div class="split split--reverse split--top" style="margin-top: clamp(34px, 5vw, 62px);">
+          <div class="split__body reveal">
+            <h3 style="font-size: 1.4rem; letter-spacing: 0.14em; margin-bottom: 14px;">一块木头的六道工序</h3>
+            <p>榫卯好不好用，一半在设计，一半在手上。旧时木匠不用图纸，靠一根“丈杆”把整栋房子的尺寸画在上面。</p>
+            <ol class="steps">
+              <li><b>选材</b>：按构件受力方向取木，避开节疤与斜纹。</li>
+              <li><b>画线</b>：以丈杆足尺放样，尺寸一次画全。</li>
+              <li><b>凿眼</b>：先凿卯眼，眼壁要直，底部略收。</li>
+              <li><b>锯榫</b>：留线锯榫，榫头略大，留给刨削修正。</li>
+              <li><b>试装</b>：干装一遍，看缝隙与角度，再拆下修整。</li>
+              <li><b>归位</b>：上架时按顺序合拢，靠自重与榫卯咬合固定。</li>
+            </ol>
+          </div>
+
+          <figure class="split__media reveal">
+            <img src="images/detail-joinery.jpg" alt="两块木构榫卯构件摆在木案上的插画，燕尾榫与卯眼尚未拼合">
+            <span class="seal seal-stamp" aria-hidden="true"><i>榫</i><i>卯</i></span>
+            <figcaption class="caption">榫头与卯眼：一个凸，一个凹，靠形状互相限制。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 试装 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">合</span>
+          <p class="eyebrow">TRY IT</p>
+          <h2>试一榫</h2>
+          <p class="chapter-head__desc">把榫头推进卯眼，两块木头就成了一件东西。按下面的按钮试一次。</p>
+        </header>
+
+        <div class="assembly reveal" id="assembly">
+          <div class="assembly__stage">
+            <svg viewBox="0 0 540 260" role="img" aria-label="榫头推入卯眼的示意动画">
+              <line class="as-line" x1="20" y1="200" x2="520" y2="200"/>
+              <!-- 可移动的榫件：先画，装入后被卯眼块遮住 -->
+              <g class="as-piece">
+                <rect class="as-wood" x="340" y="90" width="160" height="76"/>
+                <rect class="as-wood" x="270" y="112" width="70" height="32"/>
+                <path class="as-line" d="M352 90V166M368 90V166M384 90V166M400 90V166M416 90V166M432 90V166M448 90V166M464 90V166M480 90V166"/>
+              </g>
+              <!-- 卯眼块 -->
+              <path class="as-wood-dark" d="M80 90H240V112H170V148H240V166H80Z"/>
+              <path class="as-line" d="M96 90V166M112 90V166M128 90V166M144 90V166M160 90V166M176 112V148M192 112V148M208 112V148M224 112V148"/>
+              <text class="as-label" x="160" y="196" text-anchor="middle">卯眼</text>
+              <text class="as-label" x="300" y="76" text-anchor="middle">榫头</text>
+            </svg>
+          </div>
+          <div class="assembly__body">
+            <h3>榫头正在门外</h3>
+            <p>两块木头之间留着一点缝隙。推进去之后，榫头的两侧与卯眼的眼壁贴紧，木料越干缩，咬合反而越紧。</p>
+            <p class="note">提示：真实榫卯为三维咬合，此处仅演示进退关系。</p>
+            <p style="margin-top: 20px;">
+              <button class="btn" type="button" id="assemblyBtn" aria-pressed="false">拼 合</button>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 应县木塔 ===== -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">塔</span>
+          <p class="eyebrow">CASE STUDY</p>
+          <h2>应县木塔：一朵斗拱撑起六十七米</h2>
+          <p class="chapter-head__desc">山西应县佛宫寺释迦塔，建于辽清宁二年（1056），塔身五层六檐，通高 67.31 米。</p>
+        </header>
+
+        <div class="split split--reverse">
+          <div class="split__body reveal">
+            <p>木塔用了 54 种不同形制的斗拱：转角处、柱头处、补间处，各有各的做法。它们不是装饰，而是把每一层屋檐的重量分散到柱网上的节点。</p>
+            <p>近千年间，木塔经历过多次地震，主体结构仍然站立。原因之一，就是斗拱与榫卯之间留有可以微微错动的余量——刚柔并济，力来了能卸，力走了能回。</p>
+            <p>这也是中国木构最容易被忽略的一点：它的坚固不来自某一块木头的坚硬，而来自构件之间关系的合理。</p>
+          </div>
+          <figure class="split__media reveal">
+            <img src="images/card-dougong.jpg" alt="自下仰视的转角斗拱插画，层层斗拱承托起翘的飞檐">
+            <figcaption class="caption">转角斗拱：两个方向的出跳在角上相交，是最复杂的一朵。</figcaption>
+          </figure>
+        </div>
+
+        <div class="stats reveal" style="margin-top: clamp(28px, 4vw, 48px);">
+          <div class="stat">
+            <p class="stat__num">1056<small>年</small></p>
+            <span class="stat__label">辽清宁二年建<br>距今九百余年</span>
+          </div>
+          <div class="stat">
+            <p class="stat__num">67.31<small>米</small></p>
+            <span class="stat__label">塔身通高<br>现存最高木构塔</span>
+          </div>
+          <div class="stat">
+            <p class="stat__num">54<small>种</small></p>
+            <span class="stat__label">斗拱形制<br>位置不同，做法不同</span>
+          </div>
+          <div class="stat">
+            <p class="stat__num">0<small>颗</small></p>
+            <span class="stat__label">铁钉<br>全凭榫卯咬合</span>
+          </div>
+        </div>
+
+        <p style="margin-top: clamp(28px, 4vw, 46px);" class="reveal">
+          <a class="btn btn--red" href="garden.html">下一章 · 园林
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <span class="seal" aria-hidden="true"><i>檐</i><i>下</i></span>
+        <h3>檐下中国</h3>
+        <p>中国古建筑营造笔记。一个关于屋顶、斗拱与园林的课程作业站点，图文与插画均为原创。</p>
+      </div>
+      <div class="footer__nav">
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="roofs.html">屋顶 · 第五立面</a></li>
+          <li><a href="dougong.html">斗拱 · 木的关节</a></li>
+          <li><a href="garden.html">园林 · 咫尺山林</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>制作与联系</h4>
+        <ul class="contact-list">
+          <li><span>制作人</span><b data-info="author">【徐杰】</b></li>
+          <li><span>学号</span><b data-info="studentId">【243817311724】</b></li>
+          <li><span>班级</span><b data-info="className">【17】</b></li>
+          <li><span>邮箱</span><a data-info="email" href="mailto:">【徐杰@1234】</a></li>
+          <li><span>电话</span><b data-info="phone">【177-0000-0000】</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span data-info="year">2026</span> 檐下中国 · 课程作业 · 版权所有，转载请注明出处。</p>
+      <p>史料参考《营造法式》《园冶》《中国建筑史》</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

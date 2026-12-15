@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>屋顶 · 第五立面｜檐下中国</title>
+  <meta name="description" content="庑殿、歇山、攒尖、悬山、硬山：五种中国古建筑屋顶形制的结构、等级与实例，附屋顶形制对照表与屋脊走兽。">
+  <meta name="author" content="【徐杰】">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="檐下中国 · 返回首页">
+        <span class="brand__seal" aria-hidden="true">檐</span>
+        <span class="brand__text">
+          <strong>檐下中国</strong>
+          <small>UNDER THE EAVES</small>
+        </span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+        <span class="sr-only">展开导航</span>
+      </button>
+      <nav class="nav__menu" id="site-menu" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="roofs.html" class="is-active" aria-current="page">屋顶</a>
+        <a href="dougong.html">斗拱</a>
+        <a href="garden.html">园林</a>
+        <a href="about.html">关于</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main>
+    <!-- ===== 子页横幅 ===== -->
+    <section class="page-hero">
+      <img class="page-hero__img" src="images/banner-roofs.jpg" alt="薄雾中的古建筑屋顶群插画，重檐歇山与庑殿顶层层叠叠">
+      <div class="page-hero__body">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span><span>屋顶</span>
+        </nav>
+        <h1 class="page-hero__title">屋顶</h1>
+        <div class="page-hero__meta">
+          <em>CHAPTER ONE</em>
+          <p>第五立面 · 一条屋脊，决定一座房子的身份</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 导语 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="intro reveal">
+          <p class="lead dropcap">屋顶是中国建筑最容易被认出来的部分。它挡雨、遮阳，也替主人说话：庑殿只给最高等级的建筑，歇山次之，寻常人家用硬山。规矩定在前头，匠人再在规矩里把曲线做到极处。</p>
+          <p>所谓“反宇”，说的是屋面不是一条直线，而是自脊向下先陡后缓、微微凹曲；檐口到角上再向上翘起。雨水因此被甩得更远，屋里也因此多见一线天光。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 五种屋顶 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">壹</span>
+          <p class="eyebrow">FIVE ROOFS</p>
+          <h2>五种屋顶，五种身份</h2>
+          <p class="chapter-head__desc">点击名称切换。图中曲线为示意：实际做法依《营造法式》“举折”逐架折算，清式则称“举架”。</p>
+        </header>
+
+        <div class="roof-tabs" role="tablist" aria-label="屋顶形制">
+          <button type="button" role="tab" id="tab-wudian" aria-controls="panel-wudian" aria-selected="true">庑殿</button>
+          <button type="button" role="tab" id="tab-xieshan" aria-controls="panel-xieshan" aria-selected="false">歇山</button>
+          <button type="button" role="tab" id="tab-cuanjian" aria-controls="panel-cuanjian" aria-selected="false">攒尖</button>
+          <button type="button" role="tab" id="tab-xuanshan" aria-controls="panel-xuanshan" aria-selected="false">悬山</button>
+          <button type="button" role="tab" id="tab-yingshan" aria-controls="panel-yingshan" aria-selected="false">硬山</button>
+        </div>
+
+        <!-- 庑殿 -->
+        <div class="roof-panel" id="panel-wudian" role="tabpanel" aria-labelledby="tab-wudian">
+          <figure class="roof-figure">
+            <svg viewBox="0 0 460 330" role="img" aria-label="庑殿顶正立面示意图，一条正脊、四条垂脊，四面坡">
+              <defs>
+                <clipPath id="clip-wudian">
+                  <path d="M170 100 Q120 150 60 192 L56 198 H404 L400 192 Q340 150 290 100 Z"/>
+                </clipPath>
+              </defs>
+              <line class="r-ground" x1="20" y1="284" x2="440" y2="284"/>
+              <rect class="r-base" x="46" y="252" width="368" height="16"/>
+              <rect class="r-body" x="76" y="190" width="308" height="62"/>
+              <line class="r-col" x1="76" y1="190" x2="76" y2="252"/>
+              <line class="r-col" x1="153" y1="190" x2="153" y2="252"/>
+              <line class="r-col" x1="230" y1="190" x2="230" y2="252"/>
+              <line class="r-col" x1="307" y1="190" x2="307" y2="252"/>
+              <line class="r-col" x1="384" y1="190" x2="384" y2="252"/>
+              <rect class="r-wall" x="163" y="204" width="58" height="48"/>
+              <rect class="r-wall" x="239" y="204" width="58" height="48"/>
+              <path class="r-roof" d="M170 100 Q120 150 60 192 L56 198 H404 L400 192 Q340 150 290 100 Z"/>
+              <g clip-path="url(#clip-wudian)" class="r-tile">
+                <path d="M62 100V208 M78 100V208 M94 100V208 M110 100V208 M126 100V208 M142 100V208 M158 100V208 M174 100V208 M190 100V208 M206 100V208 M222 100V208 M238 100V208 M254 100V208 M270 100V208 M286 100V208 M302 100V208 M318 100V208 M334 100V208 M350 100V208 M366 100V208 M382 100V208 M398 100V208"/>
+              </g>
+              <path class="r-ridge" d="M168 99H292"/>
+              <path class="r-line" d="M170 100 Q120 150 60 192 M290 100 Q340 150 400 192"/>
+              <path class="r-label" style="fill:none;stroke:#8b7d6b;stroke-width:1" d="M230 62V92"/>
+              <text class="r-label" x="230" y="54" text-anchor="middle">正脊</text>
+            </svg>
+            <figcaption>庑殿顶 · 四坡五脊</figcaption>
+          </figure>
+          <div class="roof-info">
+            <h3>庑殿顶</h3>
+            <span class="roof-en">Wudian · Hip Roof</span>
+            <dl class="spec-list">
+              <dt>等级</dt><dd>最高。仅用于皇家主殿与重要坛庙。</dd>
+              <dt>结构</dt><dd>一条正脊、四条垂脊，四面坡；两山面不收山，屋面四角起翘。</dd>
+              <dt>实例</dt><dd>故宫太和殿（重檐庑殿），面阔十一间，通高约三十五米。</dd>
+              <dt>场合</dt><dd>宫殿正殿、陵寝享殿、孔庙大成殿。</dd>
+            </dl>
+            <p>庑殿的四个坡面在角上交汇，屋面最完整，也最难做。重檐庑殿更是在下檐之上再起一层，用于最高规格的建筑。</p>
+          </div>
+        </div>
+
+        <!-- 歇山 -->
+        <div class="roof-panel" id="panel-xieshan" role="tabpanel" aria-labelledby="tab-xieshan" hidden>
+          <figure class="roof-figure">
+            <svg viewBox="0 0 460 330" role="img" aria-label="歇山顶正立面示意图，上部两坡、下部四坡，共九条脊">
+              <defs>
+                <clipPath id="clip-xieshan">
+                  <path d="M172 92 L288 92 Q322 122 344 156 L416 204 C320 218 140 218 44 204 L116 156 Q140 122 172 92 Z"/>
+                </clipPath>
+              </defs>
+              <line class="r-ground" x1="20" y1="284" x2="440" y2="284"/>
+              <rect class="r-base" x="46" y="254" width="368" height="16"/>
+              <rect class="r-body" x="76" y="196" width="308" height="58"/>
+              <line class="r-col" x1="76" y1="196" x2="76" y2="254"/>
+              <line class="r-col" x1="153" y1="196" x2="153" y2="254"/>
+              <line class="r-col" x1="230" y1="196" x2="230" y2="254"/>
+              <line class="r-col" x1="307" y1="196" x2="307" y2="254"/>
+              <line class="r-col" x1="384" y1="196" x2="384" y2="254"/>
+              <rect class="r-wall" x="163" y="210" width="58" height="44"/>
+              <rect class="r-wall" x="239" y="210" width="58" height="44"/>
+              <path class="r-shade" d="M172 92 L288 92 Q322 122 344 156 L116 156 Q140 122 172 92 Z"/>
+              <path class="r-roof" d="M116 156 L344 156 L416 204 C320 218 140 218 44 204 Z"/>
+              <g clip-path="url(#clip-xieshan)" class="r-tile">
+                <path d="M60 92V216 M76 92V216 M92 92V216 M108 92V216 M124 92V216 M140 92V216 M156 92V216 M172 92V216 M188 92V216 M204 92V216 M220 92V216 M236 92V216 M252 92V216 M268 92V216 M284 92V216 M300 92V216 M316 92V216 M332 92V216 M348 92V216 M364 92V216 M380 92V216 M396 92V216"/>
+              </g>
+              <path class="r-ridge" d="M166 90H294"/>
+              <path class="r-line" d="M172 92 Q140 122 116 156 M288 92 Q320 122 344 156"/>
+              <path class="r-line" d="M116 156 L44 204 M344 156 L416 204"/>
+              <text class="r-label" x="230" y="54" text-anchor="middle">正脊</text>
+              <text class="r-label" x="96" y="180" text-anchor="end">戗脊</text>
+              <path class="r-label" style="fill:none;stroke:#8b7d6b;stroke-width:1" d="M230 58V86"/>
+            </svg>
+            <figcaption>歇山顶 · 九脊</figcaption>
+          </figure>
+          <div class="roof-info">
+            <h3>歇山顶</h3>
+            <span class="roof-en">Xieshan · Hip-and-Gable Roof</span>
+            <dl class="spec-list">
+              <dt>等级</dt><dd>仅次于庑殿，用于宫殿、庙宇与城楼。</dd>
+              <dt>结构</dt><dd>上部为两坡，下部为四坡；一条正脊、四条垂脊、四条戗脊，共九条，故又称九脊顶。</dd>
+              <dt>实例</dt><dd>天安门城楼（重檐歇山）、智化寺万佛阁。</dd>
+              <dt>场合</dt><dd>宫殿配殿、庙宇大殿、城楼、园林楼阁。</dd>
+            </dl>
+            <p>歇山是庑殿与悬山的混合体：两端山面保留了一个三角形山花，屋面却四面出坡。它比庑殿轻，比悬山正式，成了最常用的一种“体面”。</p>
+          </div>
+        </div>
+
+        <!-- 攒尖 -->
+        <div class="roof-panel" id="panel-cuanjian" role="tabpanel" aria-labelledby="tab-cuanjian" hidden>
+          <figure class="roof-figure">
+            <svg viewBox="0 0 460 330" role="img" aria-label="攒尖顶正面示意图，屋面收拢于一点，顶置宝顶">
+              <defs>
+                <clipPath id="clip-cuanjian">
+                  <path d="M230 92 Q160 138 86 200 C150 214 310 214 374 200 Q300 138 230 92 Z"/>
+                </clipPath>
+              </defs>
+              <line class="r-ground" x1="20" y1="284" x2="440" y2="284"/>
+              <rect class="r-base" x="70" y="250" width="320" height="18"/>
+              <line class="r-col" x1="112" y1="196" x2="112" y2="250"/>
+              <line class="r-col" x1="192" y1="196" x2="192" y2="250"/>
+              <line class="r-col" x1="268" y1="196" x2="268" y2="250"/>
+              <line class="r-col" x1="348" y1="196" x2="348" y2="250"/>
+              <path class="r-wall" d="M112 196H348V250H112Z"/>
+              <path class="r-roof" d="M230 92 Q160 138 86 200 C150 214 310 214 374 200 Q300 138 230 92 Z"/>
+              <g clip-path="url(#clip-cuanjian)" class="r-tile">
+                <path d="M96 92V216 M112 92V216 M128 92V216 M144 92V216 M160 92V216 M176 92V216 M192 92V216 M208 92V216 M224 92V216 M240 92V216 M256 92V216 M272 92V216 M288 92V216 M304 92V216 M320 92V216 M336 92V216 M352 92V216 M368 92V216"/>
+              </g>
+              <path class="r-line" d="M230 94 Q160 138 86 200 M230 94 Q300 138 374 200"/>
+              <circle class="r-dot" cx="230" cy="78" r="6"/>
+              <path class="r-line" d="M230 72V54"/>
+              <text class="r-label" x="230" y="44" text-anchor="middle">宝顶</text>
+              <text class="r-label" x="84" y="228" text-anchor="middle">垂脊</text>
+            </svg>
+            <figcaption>攒尖顶 · 四角亭</figcaption>
+          </figure>
+          <div class="roof-info">
+            <h3>攒尖顶</h3>
+            <span class="roof-en">Cuanjian · Pyramidal Roof</span>
+            <dl class="spec-list">
+              <dt>等级</dt><dd>多用于亭、阁、塔与坛庙，不以等级论高低。</dd>
+              <dt>结构</dt><dd>屋面自四面或圆面收拢于一点，顶置宝顶，没有正脊；平面可为四角、六角、八角或圆形。</dd>
+              <dt>实例</dt><dd>天坛祈年殿（三重檐圆形攒尖，高约三十八米）、颐和园知春亭。</dd>
+              <dt>场合</dt><dd>亭、塔、坛庙、园林点景建筑。</dd>
+            </dl>
+            <p>攒尖是“收”的艺术：四面坡向中心汇聚，最后用一个宝顶压住。屋顶的体量在这里被收成一点，所以亭子看起来轻，像随时可以离开地面。</p>
+          </div>
+        </div>
+
+        <!-- 悬山 -->
+        <div class="roof-panel" id="panel-xuanshan" role="tabpanel" aria-labelledby="tab-xuanshan" hidden>
+          <figure class="roof-figure">
+            <svg viewBox="0 0 460 330" role="img" aria-label="悬山顶正立面示意图，檩木伸出山墙之外">
+              <defs>
+                <clipPath id="clip-xuanshan">
+                  <path d="M150 98 L310 98 L408 198 C310 212 150 212 52 198 Z"/>
+                </clipPath>
+              </defs>
+              <line class="r-ground" x1="20" y1="284" x2="440" y2="284"/>
+              <rect class="r-base" x="62" y="254" width="336" height="16"/>
+              <rect class="r-wall" x="96" y="196" width="268" height="58"/>
+              <line class="r-col" x1="128" y1="196" x2="128" y2="254"/>
+              <line class="r-col" x1="196" y1="196" x2="196" y2="254"/>
+              <line class="r-col" x1="264" y1="196" x2="264" y2="254"/>
+              <line class="r-col" x1="332" y1="196" x2="332" y2="254"/>
+              <rect class="r-body" x="204" y="212" width="52" height="42"/>
+              <path class="r-roof" d="M150 98 L310 98 L408 198 C310 212 150 212 52 198 Z"/>
+              <g clip-path="url(#clip-xuanshan)" class="r-tile">
+                <path d="M64 98V210 M80 98V210 M96 98V210 M112 98V210 M128 98V210 M144 98V210 M160 98V210 M176 98V210 M192 98V210 M208 98V210 M224 98V210 M240 98V210 M256 98V210 M272 98V210 M288 98V210 M304 98V210 M320 98V210 M336 98V210 M352 98V210 M368 98V210 M384 98V210 M400 98V210"/>
+              </g>
+              <path class="r-ridge" d="M144 96H316"/>
+              <path class="r-line" d="M150 98 L52 198 M310 98 L408 198"/>
+              <rect class="r-shade" x="52" y="196" width="16" height="10"/>
+              <rect class="r-shade" x="70" y="196" width="16" height="10"/>
+              <rect class="r-shade" x="88" y="196" width="10" height="10"/>
+              <rect class="r-shade" x="392" y="196" width="16" height="10"/>
+              <rect class="r-shade" x="374" y="196" width="16" height="10"/>
+              <rect class="r-shade" x="362" y="196" width="10" height="10"/>
+              <text class="r-label" x="40" y="230" text-anchor="middle">檩头出山</text>
+              <path class="r-label" style="fill:none;stroke:#8b7d6b;stroke-width:1" d="M58 218L52 204"/>
+            </svg>
+            <figcaption>悬山顶 · 挑山</figcaption>
+          </figure>
+          <div class="roof-info">
+            <h3>悬山顶</h3>
+            <span class="roof-en">Xuanshan · Overhanging Gable Roof</span>
+            <dl class="spec-list">
+              <dt>等级</dt><dd>民居常用，等级低于歇山。</dd>
+              <dt>结构</dt><dd>两坡顶，檩木伸出山墙之外，又称挑山顶；出檐可以遮护山墙不受雨淋。</dd>
+              <dt>实例</dt><dd>江南、西南民居，山西古村落的厢房与门楼。</dd>
+              <dt>场合</dt><dd>民居、祠堂、库房等次要建筑。</dd>
+            </dl>
+            <p>悬山的好处很实在：山墙被屋檐护住，雨水顺着挑出的檩头滴落，墙脚不易受潮。南方多雨，所以悬山在民居里格外常见。</p>
+          </div>
+        </div>
+
+        <!-- 硬山 -->
+        <div class="roof-panel" id="panel-yingshan" role="tabpanel" aria-labelledby="tab-yingshan" hidden>
+          <figure class="roof-figure">
+            <svg viewBox="0 0 460 330" role="img" aria-label="硬山顶正立面示意图，屋面与山墙齐平">
+              <defs>
+                <clipPath id="clip-yingshan">
+                  <path d="M150 98 L310 98 L392 196 C310 208 150 208 68 196 Z"/>
+                </clipPath>
+              </defs>
+              <line class="r-ground" x1="20" y1="284" x2="440" y2="284"/>
+              <rect class="r-base" x="62" y="254" width="336" height="16"/>
+              <rect class="r-wall" x="68" y="188" width="324" height="66"/>
+              <line class="r-col" x1="104" y1="196" x2="104" y2="254"/>
+              <line class="r-col" x1="176" y1="196" x2="176" y2="254"/>
+              <line class="r-col" x1="248" y1="196" x2="248" y2="254"/>
+              <line class="r-col" x1="320" y1="196" x2="320" y2="254"/>
+              <rect class="r-body" x="196" y="208" width="68" height="46"/>
+              <path class="r-roof" d="M150 98 L310 98 L392 196 C310 208 150 208 68 196 Z"/>
+              <g clip-path="url(#clip-yingshan)" class="r-tile">
+                <path d="M78 98V204 M94 98V204 M110 98V204 M126 98V204 M142 98V204 M158 98V204 M174 98V204 M190 98V204 M206 98V204 M222 98V204 M238 98V204 M254 98V204 M270 98V204 M286 98V204 M302 98V204 M318 98V204 M334 98V204 M350 98V204 M366 98V204 M382 98V204"/>
+              </g>
+              <path class="r-ridge" d="M144 96H316"/>
+              <path class="r-line" d="M150 98 L68 196 M310 98 L392 196"/>
+              <path class="r-line" d="M68 196V254 M392 196V254"/>
+              <text class="r-label" x="60" y="232" text-anchor="end">山墙齐平</text>
+              <path class="r-label" style="fill:none;stroke:#8b7d6b;stroke-width:1" d="M64 228L67 210"/>
+            </svg>
+            <figcaption>硬山顶 · 与山墙齐平</figcaption>
+          </figure>
+          <div class="roof-info">
+            <h3>硬山顶</h3>
+            <span class="roof-en">Yingshan · Flush Gable Roof</span>
+            <dl class="spec-list">
+              <dt>等级</dt><dd>最普遍，等级最低，官式与民居皆可用。</dd>
+              <dt>结构</dt><dd>两坡顶，屋面与山墙齐平，檩木不出山墙；山墙常高出屋面以防火，称封火墙。</dd>
+              <dt>实例</dt><dd>北京四合院正房、徽州民居、北方村落。</dd>
+              <dt>场合</dt><dd>南北方民居、作坊、辅助用房。</dd>
+            </dl>
+            <p>硬山把屋顶收进墙里，省木料，也防火。徽州的马头墙把山墙做成阶梯状高出院墙，是硬山做法在民居里的另一种表情。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 对照表 ===== -->
+    <section class="section section--tight section--paper">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">表</span>
+          <p class="eyebrow">COMPARISON</p>
+          <h2>屋顶形制对照表</h2>
+          <p class="chapter-head__desc">把五种屋顶放在一张表里看，等级与做法一目了然。</p>
+        </header>
+
+        <div class="table-wrap reveal">
+          <table class="spec-table">
+            <caption>表一 · 常见屋顶形制对照（依据《营造法式》与清式做法整理）</caption>
+            <thead>
+              <tr>
+                <th scope="col">形制</th>
+                <th scope="col">等级</th>
+                <th scope="col">结构特征</th>
+                <th scope="col">典型实例</th>
+                <th scope="col">常见场合</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">庑殿顶</th>
+                <td>最高</td>
+                <td>四坡五脊，正脊一条、垂脊四条，四面坡</td>
+                <td>故宫太和殿（重檐）</td>
+                <td>宫殿正殿、陵寝、孔庙</td>
+              </tr>
+              <tr>
+                <th scope="row">歇山顶</th>
+                <td>次高</td>
+                <td>九脊，上部两坡、下部四坡，两山有山花</td>
+                <td>天安门城楼、智化寺万佛阁</td>
+                <td>宫殿、庙宇、城楼</td>
+              </tr>
+              <tr>
+                <th scope="row">攒尖顶</th>
+                <td>不拘等级</td>
+                <td>无正脊，屋面收于一点，顶置宝顶</td>
+                <td>天坛祈年殿、颐和园知春亭</td>
+                <td>亭、塔、坛庙</td>
+              </tr>
+              <tr>
+                <th scope="row">悬山顶</th>
+                <td>民居常用</td>
+                <td>两坡，檩木出山墙，又称挑山顶</td>
+                <td>江南民居、山西古村落</td>
+                <td>民居、祠堂、库房</td>
+              </tr>
+              <tr>
+                <th scope="row">硬山顶</th>
+                <td>最普遍</td>
+                <td>两坡，屋面与山墙齐平，常配封火墙</td>
+                <td>北京四合院、徽州民居</td>
+                <td>民居、作坊、辅助用房</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 脊兽 ===== -->
+    <section class="section">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">脊</span>
+          <p class="eyebrow">RIDGE BEASTS</p>
+          <h2>屋脊上的十只小兽</h2>
+          <p class="chapter-head__desc">太和殿是唯一用满十只走兽的建筑。它们排在垂脊下端，前面还有一位骑凤仙人。</p>
+        </header>
+
+        <div class="beast-intro reveal">
+          <figure class="float-figure">
+            <img src="images/detail-beast.jpg" alt="屋脊端头的一只走兽插画，蹲坐在瓦脊上望向远方">
+            <figcaption class="caption">屋脊端头的走兽，头朝外，按等级依次排列。</figcaption>
+          </figure>
+          <p class="lead">走兽的数量按建筑等级递减，通常取单数：三、五、七、九。多出来的那一只，是身份的余数。</p>
+          <p>它们蹲在垂脊下端，头朝外，最前面由一位骑凤仙人领队。位置、数量、次序都不能错：等级低一级，就要少一只。故宫太和殿用满十只，是唯一的一例。</p>
+          <p>这些小兽原本各有职务：龙管行雨，押鱼管灭火，行什管防雷。把一座木构建筑最怕的几件事——火、雷、水、邪——排成一列，交给屋脊去守。</p>
+        </div>
+
+        <ol class="beasts reveal">
+          <li><b>龙</b><span>天子之象，行云布雨</span></li>
+          <li><b>凤</b><span>百鸟之王，寓意祥瑞</span></li>
+          <li><b>狮</b><span>勇猛镇邪，护佑门庭</span></li>
+          <li><b>天马</b><span>日行千里，威德通天</span></li>
+          <li><b>海马</b><span>入海潜渊，逢凶化吉</span></li>
+          <li><b>狻猊</b><span>龙子，好烟火，护佑平安</span></li>
+          <li><b>押鱼</b><span>海中异兽，能灭火防灾</span></li>
+          <li><b>獬豸</b><span>独角神羊，明辨是非</span></li>
+          <li><b>斗牛</b><span>镇水虬龙，防灾护宅</span></li>
+          <li><b>行什</b><span>猴形带翅，寓意防雷，仅太和殿可用</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 图片排版 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="gallery">
+          <figure class="gallery__item reveal">
+            <img src="images/card-roofs.jpg" alt="雪后的屋顶，屋脊上的脊兽与瓦垄被薄雪覆盖">
+            <figcaption class="caption">雪落在筒瓦与板瓦的缝隙里，屋脊上的走兽只剩下剪影。脊兽的位置按建筑等级排定，越靠前越尊贵。</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="images/detail-tile.jpg" alt="檐口瓦当与筒瓦排列的近景插画">
+            <figcaption class="caption">檐口的瓦当封住筒瓦，滴水下垂，把雨水送出木构之外。</figcaption>
+          </figure>
+        </div>
+
+        <p style="margin-top: clamp(28px, 4vw, 46px);" class="reveal">
+          <a class="btn btn--red" href="dougong.html">下一章 · 斗拱
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <span class="seal" aria-hidden="true"><i>檐</i><i>下</i></span>
+        <h3>檐下中国</h3>
+        <p>中国古建筑营造笔记。一个关于屋顶、斗拱与园林的课程作业站点，图文与插画均为原创。</p>
+      </div>
+      <div class="footer__nav">
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="roofs.html">屋顶 · 第五立面</a></li>
+          <li><a href="dougong.html">斗拱 · 木的关节</a></li>
+          <li><a href="garden.html">园林 · 咫尺山林</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>制作与联系</h4>
+        <ul class="contact-list">
+          <li><span>制作人</span><b data-info="author">【徐杰】</b></li>
+          <li><span>学号</span><b data-info="studentId">【243817311724】</b></li>
+          <li><span>班级</span><b data-info="className">【17】</b></li>
+          <li><span>邮箱</span><a data-info="email" href="mailto:">【徐杰@1234】</a></li>
+          <li><span>电话</span><b data-info="phone">【177-0000-0000】</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span data-info="year">2026</span> 檐下中国 · 课程作业 · 版权所有，转载请注明出处。</p>
+      <p>史料参考《营造法式》《园冶》《中国建筑史》</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

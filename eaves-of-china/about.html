@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>关于本站 · 制作说明｜檐下中国</title>
+  <meta name="description" content="檐下中国的制作说明：配色、字体、版式、站点结构、技术点与联系方式。">
+  <meta name="author" content="【徐杰】">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="檐下中国 · 返回首页">
+        <span class="brand__seal" aria-hidden="true">檐</span>
+        <span class="brand__text">
+          <strong>檐下中国</strong>
+          <small>UNDER THE EAVES</small>
+        </span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+        <span class="sr-only">展开导航</span>
+      </button>
+      <nav class="nav__menu" id="site-menu" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="roofs.html">屋顶</a>
+        <a href="dougong.html">斗拱</a>
+        <a href="garden.html">园林</a>
+        <a href="about.html" class="is-active" aria-current="page">关于</a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero__img" src="images/banner-about.jpg" alt="古建筑内部梁架插画，光线从格扇窗斜射进来">
+      <div class="page-hero__body">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span><span>关于</span>
+        </nav>
+        <h1 class="page-hero__title">关于本站</h1>
+        <div class="page-hero__meta">
+          <em>COLOPHON</em>
+          <p>附记 · 一份作业的做法与出处</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 制作人 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">人</span>
+          <p class="eyebrow">MAKER</p>
+          <h2>制作人</h2>
+          <p class="chapter-head__desc">本站为课程作业，独立完成选题、撰文、插画、页面与交互。</p>
+        </header>
+
+        <div class="profile reveal">
+          <span class="seal" aria-hidden="true"><i>檐</i><i>下</i></span>
+          <div class="profile__info">
+            <p><span>姓　名</span><b data-info="author">【徐杰】</b></p>
+            <p><span>学　号</span><b data-info="studentId">【243817311724】</b></p>
+            <p><span>班　级</span><b data-info="className">【17】</b></p>
+            <p><span>院　校</span><b data-info="school">【文理】</b></p>
+            <p><span>邮　箱</span><a data-info="email" href="mailto:">【徐杰@xxx.com】</a></p>
+            <p><span>电　话</span><b data-info="phone">【138-0000-0000】</b></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 设计说明 ===== -->
+    <section class="section section--tight section--paper">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">设</span>
+          <p class="eyebrow">DESIGN NOTES</p>
+          <h2>设计说明</h2>
+          <p class="chapter-head__desc">整体按“册页”来做：米色纸底、宋体标题、朱砂只用在一处重点上，其余交给留白。</p>
+        </header>
+
+        <div class="about-cols reveal">
+          <div class="about-block">
+            <h3>配色</h3>
+            <p>取中国传统色的五色体系：纸为底，墨为字，朱砂作印章与强调，黛青压住页脚，赭金只用于细线。全站不出现高饱和的纯色块，避免抢内容。</p>
+            <div class="swatches">
+              <div class="swatch"><i style="background:#f4eee2"></i><b>宣纸</b><span>#F4EEE2</span></div>
+              <div class="swatch"><i style="background:#211d19"></i><b>墨</b><span>#211D19</span></div>
+              <div class="swatch"><i style="background:#9e3b32"></i><b>朱砂</b><span>#9E3B32</span></div>
+              <div class="swatch"><i style="background:#2c4349"></i><b>黛青</b><span>#2C4349</span></div>
+              <div class="swatch"><i style="background:#6e7f63"></i><b>石绿</b><span>#6E7F63</span></div>
+              <div class="swatch"><i style="background:#b08a4f"></i><b>赭金</b><span>#B08A4F</span></div>
+            </div>
+          </div>
+
+          <div class="about-block">
+            <h3>字体与版式</h3>
+            <p>全部使用系统自带字体，不加载网络字体，保证断网时也能正常打开：标题用宋体，正文用黑体，引文与图注用楷体。</p>
+            <dl class="type-spec">
+              <div><dt>标题</dt><dd>Songti SC / SimSun，字距 0.06–0.16em</dd></div>
+              <div><dt>正文</dt><dd>PingFang SC / Microsoft YaHei，行高 1.9</dd></div>
+              <div><dt>引文</dt><dd>KaiTi / STKaiti，用于图注、《园冶》引句</dd></div>
+              <div><dt>栅格</dt><dd>最大宽度 1180px，两栏图文按 0.85 : 1.15 分配</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="about-cols reveal">
+          <div class="about-block">
+            <h3>素材</h3>
+            <p>全站插画按统一提示词生成后，再统一裁切、降饱和、压到网页尺寸，形成同一套“工笔淡彩”的视觉。屋顶、斗拱、榫卯的结构图为手写 SVG，可直接放大不失真。</p>
+            <p>提示词全部保存在站点根目录的 <b>ai.txt</b> 中，可逐条复现。</p>
+          </div>
+          <div class="about-block">
+            <h3>交互</h3>
+            <p>只用原生 JavaScript：滚动显现、屋顶切换、斗拱构件高亮、榫卯试装、图集横向滚动、表单校验。没有引入任何第三方前端框架或 UI 库。</p>
+            <p>所有动效都遵循“可读优先”：时长在 0.3–1 秒之间，不做弹跳与旋转。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 站点结构 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">构</span>
+          <p class="eyebrow">STRUCTURE</p>
+          <h2>站点结构</h2>
+          <p class="chapter-head__desc">首页加四个子页，统一使用同一份样式表；图片、音频、视频分目录存放。</p>
+        </header>
+
+        <ul class="file-list reveal">
+          <li><span class="path">eaves-of-china/</span><span class="desc">站点根目录</span></li>
+          <li><span class="path">index.html</span><span class="desc">首页：主视觉、三章入口、瓦作、配乐、演示视频</span></li>
+          <li><span class="path">roofs.html</span><span class="desc">子页：五种屋顶形制、对照表、脊兽</span></li>
+          <li><span class="path">dougong.html</span><span class="desc">子页：斗拱分解图、榫卯、试装、应县木塔</span></li>
+          <li><span class="path">garden.html</span><span class="desc">子页：借景四法、移步换景、造园四要素</span></li>
+          <li><span class="path">about.html</span><span class="desc">子页：制作人、设计说明、留言表单</span></li>
+          <li><span class="path">ai.txt</span><span class="desc">全部提示词（文生图 / 文案 / 代码）</span></li>
+          <li><span class="path">css/</span><span class="desc">样式目录</span></li>
+          <li><span class="path"><span class="indent">└</span> style.css</span><span class="desc">全站唯一样式表</span></li>
+          <li><span class="path">js/</span><span class="desc">脚本目录</span></li>
+          <li><span class="path"><span class="indent">├</span> site-config.js</span><span class="desc">姓名、学号、联系方式（只改这一处）</span></li>
+          <li><span class="path"><span class="indent">└</span> main.js</span><span class="desc">导航、动效与页面交互</span></li>
+          <li><span class="path">images/</span><span class="desc">15 张插画、图标</span></li>
+          <li><span class="path">audio/</span><span class="desc">音频目录</span></li>
+          <li><span class="path"><span class="indent">└</span> ting-yan.mp3</span><span class="desc">原创配乐《听檐》</span></li>
+          <li><span class="path">videos/</span><span class="desc">视频目录</span></li>
+          <li><span class="path"><span class="indent">└</span> demo.mp4</span><span class="desc">作品演示视频</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 技术点 ===== -->
+    <section class="section section--tight section--paper">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">技</span>
+          <p class="eyebrow">CHECKLIST</p>
+          <h2>技术点自查</h2>
+          <p class="chapter-head__desc">课程要求涉及的每一项，在本站都能找到对应的位置。</p>
+        </header>
+
+        <div class="table-wrap reveal">
+          <table class="spec-table">
+            <caption>表二 · 技术点与实现位置</caption>
+            <thead>
+              <tr>
+                <th scope="col">技术点</th>
+                <th scope="col">实现位置</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">基本元素与超链接</th><td>全站：标题、段落、图片、列表、锚文本与页间跳转</td></tr>
+              <tr><th scope="row">CSS 样式表</th><td>css/style.css，全站唯一外部样式表，含变量、伪元素与媒体查询</td></tr>
+              <tr><th scope="row">盒子模型 / 边框 / 背景</th><td>卡片、图框、页脚；纸纹底由 CSS 渐变与内联 SVG 噪点合成</td></tr>
+              <tr><th scope="row">浮动与弹性布局</th><td>屋顶页面的图文环绕（float）；导航、卡片、数据条（flex）</td></tr>
+              <tr><th scope="row">表格</th><td>roofs.html 屋顶形制对照表；about.html 技术点表</td></tr>
+              <tr><th scope="row">有序 / 无序列表</th><td>屋顶页走兽（有序）；斗拱页工序（有序）；首页瓦作（无序）</td></tr>
+              <tr><th scope="row">表单控件</th><td>about.html 留言表单：文本框、邮箱、下拉、单选、复选、文本域、按钮</td></tr>
+              <tr><th scope="row">音频</th><td>首页《听檐》，audio 标签 + 波形动画</td></tr>
+              <tr><th scope="row">视频</th><td>首页作品演示，video 标签 + 封面图</td></tr>
+              <tr><th scope="row">动画</th><td>主视觉缓慢推近、滚动显现、波形、面板切换（CSS keyframes + transition）</td></tr>
+              <tr><th scope="row">JavaScript 交互</th><td>导航、屋顶切换、斗拱高亮、榫卯试装、图集滚动、表单校验</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 留言表单 ===== -->
+    <section class="section">
+      <div class="wrap">
+        <div class="form-layout">
+          <div class="reveal">
+            <p class="eyebrow">MESSAGE</p>
+            <h2 style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); margin: 14px 0 16px;">留一句话</h2>
+            <p>对内容、排版或交互有任何建议，都可以写在这里。</p>
+            <p class="note">表单为前端演示：提交后只在本地显示提示，不会上传或保存任何数据。</p>
+            <p class="note">也可以直接写信：<a data-info="email" href="mailto:" style="border-bottom:1px solid var(--line);">【邮箱】</a></p>
+          </div>
+
+          <form class="form reveal" id="messageForm" novalidate>
+            <div class="field field--row">
+              <div class="field">
+                <label for="name">称呼<i>*</i></label>
+                <input type="text" id="name" name="name" placeholder="怎么称呼你" required maxlength="20" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">邮箱<i>*</i></label>
+                <input type="email" id="email" name="email" placeholder="用于收到回信" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="topic">想聊的章节</label>
+              <select id="topic" name="topic">
+                <option value="roofs">屋顶 · 第五立面</option>
+                <option value="dougong">斗拱 · 木的关节</option>
+                <option value="garden">园林 · 咫尺山林</option>
+                <option value="site" selected>整站建议</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">留言<i>*</i></label>
+              <textarea id="message" name="message" placeholder="不少于十个字" required minlength="10" maxlength="300"></textarea>
+              <span class="hint">最多 300 字，请勿填写隐私信息。</span>
+            </div>
+
+            <div class="field">
+              <label>是否希望收到回复</label>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="reply" value="yes" checked> 希望</label>
+                <label class="choice"><input type="radio" name="reply" value="no"> 不必</label>
+              </div>
+            </div>
+
+            <label class="choice">
+              <input type="checkbox" id="agree" name="agree" required>
+              同意将该留言用于课程展示
+            </label>
+
+            <div class="form-actions">
+              <button class="btn btn--red" type="submit">发送留言</button>
+              <button class="btn" type="reset">重新填写</button>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 版权 ===== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <header class="chapter-head reveal">
+          <span class="chapter-head__no" aria-hidden="true">权</span>
+          <p class="eyebrow">COPYRIGHT</p>
+          <h2>版权声明</h2>
+        </header>
+        <div class="intro reveal">
+          <p>本站文字、插画与代码为课程作业原创，参考书目：《营造法式》（李诫，1103 年）、《园冶》（计成，1631 年）、《中国建筑史》（梁思成）。应县木塔通高 67.31 米、太和殿通高约 35 米等数据引自公开资料。</p>
+          <p>欢迎转载与课堂引用，请注明作者与出处，勿用于商业用途。插画由 AI 依据本站提示词生成，提示词全文见 <b>ai.txt</b>；结构示意图为手写 SVG，可自由放大查看。</p>
+          <p class="note">© <span data-info="year">2026</span> 檐下中国 · <span data-info="author">【姓名】</span> · <span data-info="school">【学校】</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <span class="seal" aria-hidden="true"><i>檐</i><i>下</i></span>
+        <h3>檐下中国</h3>
+        <p>中国古建筑营造笔记。一个关于屋顶、斗拱与园林的课程作业站点，图文与插画均为原创。</p>
+      </div>
+      <div class="footer__nav">
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="roofs.html">屋顶 · 第五立面</a></li>
+          <li><a href="dougong.html">斗拱 · 木的关节</a></li>
+          <li><a href="garden.html">园林 · 咫尺山林</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>制作与联系</h4>
+        <ul class="contact-list">
+          <li><span>制作人</span><b data-info="author">【徐杰】</b></li>
+          <li><span>学号</span><b data-info="studentId">【243817311724】</b></li>
+          <li><span>班级</span><b data-info="className">【17】</b></li>
+          <li><span>邮箱</span><a data-info="email" href="mailto:">【徐杰@1234】</a></li>
+          <li><span>电话</span><b data-info="phone">【177-0000-0000】</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span data-info="year">2026</span> 檐下中国 · 课程作业 · 版权所有，转载请注明出处。</p>
+      <p>史料参考《营造法式》《园冶》《中国建筑史》</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
